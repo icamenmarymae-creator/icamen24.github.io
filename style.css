@@ -7,6 +7,11 @@
 
 html {
     scroll-behavior: smooth;
+    scroll-padding-top: 100px
+}
+
+section[id] {
+    scroll-margin-top: 100px;
 }
 
 body {
@@ -259,6 +264,9 @@ header {
     max-width: 1200px;
 
     margin: 100px auto;
+    padding-top: 20px;
+
+    scroll-margin-top: 100px;
 }
 
 .section > h2 {
