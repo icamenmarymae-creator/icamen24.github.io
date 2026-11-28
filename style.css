@@ -7,7 +7,7 @@
 
 html {
     scroll-behavior: smooth;
-    scroll-padding-top: 100px
+    scroll-padding-top: 100px;
 }
 
 section[id] {
@@ -125,28 +125,62 @@ header {
    ===================================== */
 
 .hero {
-    
-.hero-image {
-    width: 100%;
+    width: 90%;
+    max-width: 1200px;
+    min-height: 85vh;
+
+    margin: auto;
+    padding: 60px 0;
+
     display: flex;
-    justify-content: center;
-    align-items: center;=
-    overflow: hidden;
-}
+    align-items: center;
+    justify-content: space-between;
 
-.hero-image img {
-    width: 280px;
-    height: 320px;
-    object-fit: cover;
-    border-radius: 20px;
-    border: 3px solid #00e5c3;
-    box-shadow: 0 0 15px #00e5c3;
-    display: block;
-
+    gap: 40px;
 }
 
 .hero-text {
+    flex: 1 1 55%;
     max-width: 600px;
+}
+
+.code-box {
+    flex: 1 1 45%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    min-width: 0;
+}
+
+.hero-image {
+    width: 100%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 10px;
+}
+
+.hero-image img {
+    display: block;
+
+    width: 250px;
+    height: 290px;
+
+    max-width: 100%;
+
+    object-fit: cover;
+    object-position: center;
+
+    border-radius: 20px;
+
+    border: 3px solid #00e5c3;
+
+    box-shadow:
+        0 0 15px #00e5c3;
 }
 
 .hero h1 {
@@ -241,6 +275,7 @@ header {
     text-shadow:
         0 0 10px rgba(0, 255, 255, 0.3);
 }
+
 .profile-picture {
     width: 220px;
     height: 220px;
@@ -915,11 +950,16 @@ footer p:first-child {
     .code-box {
         width: 100%;
 
-        padding: 20px;
+        padding: 10px;
 
         font-size: 13px;
 
         overflow-x: auto;
+    }
+
+    .hero-image img {
+        width: 220px;
+        height: 255px;
     }
 
 
