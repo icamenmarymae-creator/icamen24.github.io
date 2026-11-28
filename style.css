@@ -214,53 +214,6 @@ header {
 
 
 /* =====================================
-   PERSONAL INFORMATION / CODE BOX
-   ===================================== */
-
-.code-box {
-    width: 420px;
-
-    padding: 25px;
-
-    background: #0d1117;
-
-    border:
-        1px solid rgba(0, 255, 255, 0.3);
-
-    border-radius: 12px;
-
-    font-family: "Courier New", monospace;
-
-    line-height: 1.8;
-
-    box-shadow:
-        0 0 30px rgba(0, 255, 255, 0.08);
-}
-
-.code-box h2 {
-    color: #00ffff;
-
-    margin-bottom: 15px;
-
-    font-size: 20px;
-}
-
-.code-box p {
-    color: #c9d1d9;
-
-    margin-bottom: 5px;
-}
-
-.green {
-    color: #7ee787;
-}
-
-.purple {
-    color: #d2a8ff;
-}
-
-
-/* =====================================
    GENERAL SECTIONS
    ===================================== */
 
@@ -287,6 +240,71 @@ header {
 
     text-shadow:
         0 0 10px rgba(0, 255, 255, 0.3);
+}
+.profile-picture {
+    width: 220px;
+    height: 220px;
+
+    object-fit: cover;
+
+    border-radius: 50%;
+
+    border:
+        2px solid #00ffff;
+
+    box-shadow:
+        0 0 25px rgba(0, 255, 255, 0.2);
+}
+
+.profile-card {
+    min-width: 220px;
+
+    padding: 30px;
+
+    text-align: center;
+
+    background: rgba(13, 17, 23, 0.9);
+
+    border:
+        1px solid rgba(0, 255, 255, 0.25);
+
+    border-radius: 15px;
+}
+
+.profile-icon {
+    width: 100px;
+    height: 100px;
+
+    margin: auto auto 20px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border:
+        2px solid #00ffff;
+
+    border-radius: 50%;
+
+    color: #00ffff;
+
+    font-family: "Courier New", monospace;
+
+    font-size: 25px;
+
+    box-shadow:
+        0 0 20px rgba(0, 255, 255, 0.25);
+}
+
+.profile-card h3 {
+    color: #00ffff;
+
+    margin-bottom: 8px;
+}
+
+.profile-card p {
+    color: #8b949e;
 }
 
 
