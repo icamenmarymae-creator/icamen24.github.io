@@ -125,19 +125,24 @@ header {
    ===================================== */
 
 .hero {
-    min-height: 90vh;
-
-    width: 90%;
-    max-width: 1200px;
-
-    margin: auto;
-
+    
+.hero-image {
+    width: 100%;
     display: flex;
+    justify-content: center;
+    align-items: center;=
+    overflow: hidden;
+}
 
-    align-items: center;
-    justify-content: space-between;
+.hero-image img {
+    width: 280px;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 20px;
+    border: 3px solid #00e5c3;
+    box-shadow: 0 0 15px #00e5c3;
+    display: block;
 
-    gap: 50px;
 }
 
 .hero-text {
